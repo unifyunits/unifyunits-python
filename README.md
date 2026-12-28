@@ -1,8 +1,11 @@
 # UnifyUnits Python SDK
 
-Python client for the hosted UnifyUnits Measurement API. Conversion values are
-sent as decimal strings to preserve precision; the package does not bundle
-conversion factors or private measurement data.
+Python client for the hosted [UnifyUnits](https://unifyunits.com/) Measurement
+API. Conversion values are sent as decimal strings to preserve precision; the
+package does not bundle conversion factors or private measurement data.
+
+The [developer documentation](https://developers.unifyunits.com/) covers every
+endpoint and how to get an API key.
 
 ## Requirements and install
 
